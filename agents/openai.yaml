@@ -1,0 +1,4 @@
+interface:
+  display_name: "美食摄影与去网格"
+  short_description: "参考实拍制作写实菜品推广图，检测并减弱放大后的规则网格纹"
+  default_prompt: "请用 $food-photo-realism 做一张写实的菜品推广图，按实拍参考把握火候和质感，检测并去除网格纹，给我看两倍放大的细节。"
